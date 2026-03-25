@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO BÁSICO -->
+    <meta name="description"
+        content="Proyectos realizados por Alejandro Gallardo, desarrollador web freelance. Incluye AlexCam, portafolio, app de tareas y dashboard.">
+    <meta name="keywords" content="proyectos, desarrollador web, alexcam, portafolio, react, python">
+    <meta name="author" content="Alejandro Gallardo">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <title>Proyectos · Alejandro Gallardo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- PARTICULAS DE FONDO -->
+    <div id="particles-js"></div>
+
+    <!-- ESTELA DEL CURSOR -->
+
+    <header>
+        <nav class="navbar">
+            <div class="logo-dynamic">
+                <span class="logo-dev">Dev</span>
+                <span class="logo-alejandro">Alejandro</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobre-mi.html">Sobre mí</a></li>
+                <li><a href="proyectos.html" class="active">Proyectos</a></li>
+                <li><a href="certificaciones.html">Certificaciones</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page">
+        <h1 class="page-title">Mis Proyectos</h1>
+
+        <div class="projects-grid">
+            <!-- Proyecto 1: AlexCam -->
+            <a href="#" class="project-card" onclick="showProjectModal(1); return false;">
+                <img src="images/proyectos/alexcam.jpg" alt="AlexCam"
+                    onerror="this.src='https://via.placeholder.com/400x200/0a2540/4f9fff?text=AlexCam'">
+                <div class="project-info">
+                    <h3>AlexCam</h3>
+                    <p>Sistema de cotización para venta e instalación de cámaras de seguridad. Catálogo, carrito y panel
+                        admin.</p>
+                    <span class="project-tech">HTML · CSS · JavaScript · JSON</span>
+                </div>
+            </a>
+
+            <!-- Proyecto 2 -->
+            <a href="#" class="project-card" onclick="showProjectModal(2); return false;">
+                <img src="images/proyectos/proyecto2.jpg" alt="Proyecto 2"
+                    onerror="this.src='https://via.placeholder.com/400x200/1f4068/ffffff?text=Próximo+Proyecto'">
+                <div class="project-info">
+                    <h3>Portafolio Profesional</h3>
+                    <p>Este portafolio que estás viendo. Diseño elegante con animaciones, modo oscuro y experiencia
+                        interactiva.</p>
+                    <span class="project-tech">HTML · CSS · JavaScript · Particles</span>
+                </div>
+            </a>
+
+            <!-- Proyecto 3: ObraXpress -->
+            <a href="#" class="project-card" onclick="showProjectModal(3); return false;">
+                <img src="images/proyectos/obraxpress.jpg" alt="ObraXpress"
+                    onerror="this.src='https://via.placeholder.com/400x200/2c6c9e/ffffff?text=ObraXpress'">
+                <div class="project-info">
+                    <h3>ObraXpress</h3>
+                    <p>Plataforma para gestión y cotización de proyectos de construcción y remodelación.</p>
+                    <span class="project-tech">Laravel · PHP · MySQL</span>
+                </div>
+            </a>
+
+            <!-- Proyecto 4: Meraki Reservas -->
+            <a href="#" class="project-card" onclick="showProjectModal(4); return false;">
+                <img src="images/proyectos/meraki-reservas.jpg" alt="Sistema de Reservas Meraki"
+                    onerror="this.src='https://via.placeholder.com/400x200/3776ab/ffffff?text=Meraki+Reservas'">
+                <div class="project-info">
+                    <h3>Sistema de Reservas Meraki</h3>
+                    <p>Sistema de reservas online para el negocio Meraki, con gestión de citas y disponibilidad.</p>
+                    <span class="project-tech">Laravel · PHP · Vue.js · MySQL</span>
+                </div>
+            </a>
+        </div>
+    </main>
+
+    <!-- MODAL PARA DETALLE DE PROYECTOS -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeProjectModal()">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Alejandro Gallardo · Todos los derechos reservados</p>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE WHATSAPP -->
+    <a href="https://wa.me/59168833808" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="script.js"></script>
+    <script>
+        // Función para mostrar modal de proyectos
+        function showProjectModal(projectId) {
+            const modal = document.getElementById('projectModal');
+            const modalContent = document.getElementById('modalContent');
+
+            const projects = {
+                1: {
+                    title: 'AlexCam',
+                    description: 'Sistema completo de cotización para venta e instalación de cámaras de seguridad.',
+                    features: [
+                        '✅ Catálogo de productos con filtros por categoría',
+                        '✅ Carrito de cotización con localStorage',
+                        '✅ Envío de pedido por WhatsApp',
+                        '✅ Panel de administración protegido',
+                        '✅ Banner de marcas (Dahua, Hikvision, Círculo Rojo)',
+                        '✅ 100% responsive'
+                    ],
+                    tech: 'HTML, CSS, JavaScript, JSON',
+                    link: 'https://github.com/tuusuario/alexcam',
+                    image: 'images/proyectos/alexcam-detalle.jpg'
+                },
+                2: {
+                    title: 'Portafolio Profesional',
+                    description: 'Portafolio personal con diseño elegante y animaciones interactivas.',
+                    features: [
+                        '✅ Diseño multipágina (Inicio, Sobre mí, Proyectos, Certificaciones, Contacto)',
+                        '✅ Partículas de fondo animadas',
+                        '✅ Texto con efecto máquina de escribir',
+                        '✅ Tarjetas con efecto flotante 3D',
+                        '✅ Estela de cursor personalizada',
+                        '✅ Barras de progreso en habilidades',
+                        '✅ 100% responsive'
+                    ],
+                    tech: 'HTML, CSS, JavaScript, Particles.js, Typed.js',
+                    link: 'https://github.com/tuusuario/portafolio',
+                    image: 'images/proyectos/portafolio-detalle.jpg'
+                },
+                3: {
+                    title: 'ObraXpress',
+                    description: 'Plataforma para gestión y cotización de proyectos de construcción y remodelación.',
+                    features: [
+                        '✅ Cotización de materiales y mano de obra',
+                        '✅ Gestión de proyectos activos',
+                        '✅ Seguimiento de avance de obra',
+                        '✅ Panel de clientes',
+                        '✅ 100% responsive'
+                    ],
+                    tech: 'Laravel, PHP, MySQL',
+                    link: 'https://github.com/tuusuario/obraxpress',
+                    image: 'images/proyectos/obraxpress.jpg'
+                },
+                4: {
+                    title: 'Sistema de Reservas Meraki',
+                    description: 'Sistema de reservas online para el negocio Meraki, con gestión de citas y disponibilidad en tiempo real.',
+                    features: [
+                        '✅ Reserva de citas online',
+                        '✅ Gestión de disponibilidad',
+                        '✅ Confirmación automática',
+                        '✅ Panel de administración',
+                        '✅ 100% responsive'
+                    ],
+                    tech: 'Laravel, PHP, Vue.js, MySQL',
+                    link: 'https://github.com/tuusuario/meraki-reservas',
+                    image: 'images/proyectos/meraki-reservas.jpg'
+                }
+            };
+
+            const proj = projects[projectId];
+
+            modalContent.innerHTML = `
+                <h2 class="glow-text">${proj.title}</h2>
+                <img src="${proj.image}" alt="${proj.title}" style="width:100%; border-radius:16px; margin:20px 0;" onerror="this.src='https://via.placeholder.com/600x300/0a2540/4f9fff?text=${proj.title}'">
+                <p style="color: var(--text-secondary); margin-bottom:20px;">${proj.description}</p>
+                <h3 style="color: var(--accent); margin-bottom:10px;">Características:</h3>
+                <ul style="color: var(--text-secondary); margin-bottom:20px; padding-left:20px;">
+                    ${proj.features.map(f => `<li style="margin-bottom:8px;">${f}</li>`).join('')}
+                </ul>
+                <p style="color: var(--text-primary); margin-bottom:20px;"><strong>Tecnologías:</strong> ${proj.tech}</p>
+                <a href="${proj.link}" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display:inline-block; margin-top:10px;">
+                    <i class="fab fa-github"></i> Ver en GitHub
+                </a>
+            `;
+
+            modal.style.display = 'flex';
+        }
+
+        function closeProjectModal() {
+            document.getElementById('projectModal').style.display = 'none';
+        }
+
+        // Cerrar modal al hacer clic fuera
+        window.onclick = function (event) {
+            const modal = document.getElementById('projectModal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+
+</html>

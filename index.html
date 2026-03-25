@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO BÁSICO -->
+    <meta name="description"
+        content="Portafolio profesional de Alejandro Gallardo, desarrollador web freelance especializado en soluciones digitales, HTML, CSS, JavaScript y React.">
+    <meta name="keywords"
+        content="desarrollador web, freelance, portafolio, alejandro gallardo, alexcam, react, javascript, python">
+    <meta name="author" content="Alejandro Gallardo">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <title>Alejandro Gallardo · Ingeniero de sistemas</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- PARTICULAS DE FONDO -->
+    <div id="particles-js"></div>
+
+    <!-- ESTELA DEL CURSOR (se genera automáticamente con script.js) -->
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+            <div class="logo-dynamic">
+                <span class="logo-dev">Dev</span>
+                <span class="logo-alejandro">Alejandro</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobre-mi.html">Sobre mí</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="certificaciones.html">Certificaciones</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <main class="hero">
+        <div class="hero-content">
+            <!-- IMAGEN DE PERFIL - OPCIÓN 1: SOMBRA SUAVE -->
+            <img src="images/profile.jpeg" alt="Alejandro Gallardo" class="profile-img"
+                onerror="this.src='https://via.placeholder.com/400x400/0a2540/4f9fff?text=AG'">
+
+            <h1 class="glow-text">Alejandro Gallardo</h1>
+            <p class="hero-subtitle">
+                <span class="typed-text"></span>
+                <span class="cursor">&nbsp;</span>
+            </p>
+            <p class="hero-description">Creo experiencias web elegantes, funcionales y profesionales. De tus ideas a la
+                realidad.</p>
+
+            <div class="hero-buttons">
+                <a href="CV 2026.jpg" download="CV-Alejandro-Gallardo.jpg" class="btn-primary">
+                    <i class="fas fa-download"></i> Descargar CV
+                </a>
+                <a href="contacto.html" class="btn-secondary">
+                    <i class="fas fa-comment"></i> Contactame
+                </a>
+            </div>
+
+            <!-- REDES SOCIALES CON HOVER MEJORADO -->
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/alejandro-gallardo-parada-6b32323ab/" target="_blank" rel="noopener noreferrer"><i
+                        class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/AlejandroGP20" target="_blank" rel="noopener noreferrer"><i
+                        class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/alejandro.gallardop?igsh=MXZvcGM1ZG1scXI4dw==" target="_blank" rel="noopener noreferrer"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/59168833808" target="_blank" rel="noopener noreferrer"><i
+                        class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </main>
+
+    <!-- SECCIÓN DE PROYECTOS DESTACADOS -->
+    <section class="featured-projects">
+        <div class="container">
+            <h2 class="section-subtitle">Proyectos destacados</h2>
+            <div class="projects-grid-mini">
+                <a href="proyectos.html" class="mini-card">
+                    <img src="images/proyectos/meraki-reservas.jpg" alt="Sistema de Reservas Meraki"
+                        onerror="this.style.display='none'">
+                    <div class="mini-card-body">
+                        <h4>Sistema de Reservas Meraki</h4>
+                        <p>Reservas online con Laravel, PHP y Vue.js</p>
+                    </div>
+                </a>
+                <a href="proyectos.html" class="mini-card">
+                    <img src="images/proyectos/obraxpress.jpg" alt="ObraXpress"
+                        onerror="this.style.display='none'">
+                    <div class="mini-card-body">
+                        <h4>ObraXpress</h4>
+                        <p>Gestión y cotización de proyectos de construcción</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Alejandro Gallardo · Todos los derechos reservados</p>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE WHATSAPP -->
+    <a href="https://wa.me/59168833808" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
